@@ -1,0 +1,4679 @@
+{
+ "0": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.466,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.227,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.417,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.364,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "1": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.483,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.12,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.417,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.182,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "2": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.594,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 1.0,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.636,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.625,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "3": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.55,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.556,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.364,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.444,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "4": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.489,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.238,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.364,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.455,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "5": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.447,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 1.0,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.636,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.4,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "6": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 1.0,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.375,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.364,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "7": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.579,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 1.0,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.538,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.667,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "8": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.733,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 1.0,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.778,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "9": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.389,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 1.0,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.375,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.3,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "10": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.633,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.577,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.545,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "11": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.446,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.375,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.7,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "12": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.306,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.111,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.615,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "13": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.51,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.2,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "14": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.354,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.19,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.692,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "15": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.556,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.364,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.444,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "16": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.25,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.625,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "17": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.438,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.556,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.636,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.364,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "18": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.389,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.467,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.364,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.333,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "19": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.692,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.364,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.667,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "20": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.535,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.588,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.333,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "21": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.417,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.273,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.462,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "22": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.692,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.688,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.538,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.455,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "23": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.439,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 1.0,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.364,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "24": {
+  "round": 1,
+  "temperature": 0.4,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.365,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.286,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "25": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.46,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 1.0,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.417,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.444,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "26": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.714,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 1.0,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.538,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.778,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "27": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.472,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.533,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.8,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.4,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "28": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.463,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.333,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.286,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.3,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "29": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.378,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.263,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.417,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.333,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "30": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.485,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.348,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.412,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.455,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "31": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.535,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "32": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.387,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.409,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.429,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "33": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.644,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.684,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.526,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "34": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.437,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.421,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.611,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.429,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "35": {
+  "round": 1,
+  "temperature": 0.4,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.63,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.667,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.909,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "36": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.447,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.476,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.706,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "37": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.537,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.432,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.867,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 1.0,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "38": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.588,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.667,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "39": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.347,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.375,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.632,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.333,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "40": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.46,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.667,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.692,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "41": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.448,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.19,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "42": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.494,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.588,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.789,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "43": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.356,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.556,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.4,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "44": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.404,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.391,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.462,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.333,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "45": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.495,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.667,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.533,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.444,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "46": {
+  "round": 1,
+  "temperature": 0.4,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.688,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.692,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.75,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.444,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "47": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.402,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.538,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.533,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "48": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.482,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.818,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.444,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "49": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.406,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.067,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.462,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.364,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "50": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.343,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 1.0,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.462,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.4,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "51": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.372,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 1.0,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.455,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "52": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.36,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 1.0,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.429,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.455,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "53": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.811,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 1.0,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.4,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.182,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "54": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.422,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.4,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.591,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "55": {
+  "round": 1,
+  "temperature": 0.4,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.455,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.476,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.636,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "56": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.475,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.154,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.533,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.375,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "57": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.37,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.4,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.75,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.333,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "58": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.588,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.333,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.533,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.364,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "59": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.489,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.308,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.467,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.364,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "60": {
+  "round": 1,
+  "temperature": 0.4,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.449,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 1.0,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.385,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.667,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "61": {
+  "round": 1,
+  "temperature": 0.4,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.468,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 1.0,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.429,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "62": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.468,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 1.0,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.667,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.778,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "63": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.346,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 1.0,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.385,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.667,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "64": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.542,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 1.0,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.462,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.444,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "65": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.394,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 1.0,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.533,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "66": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.455,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 1.0,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.333,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "67": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.519,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.742,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.762,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.444,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "68": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.212,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.433,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.364,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "69": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.292,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.2,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.75,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.364,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "70": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.409,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.167,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.333,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "71": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.585,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.333,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.444,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "72": {
+  "round": 1,
+  "temperature": 0.4,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.812,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.091,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.667,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "73": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.25,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.222,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.833,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "74": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.492,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.444,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.692,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "75": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.647,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.833,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "76": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.444,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.667,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "77": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.375,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.387,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.308,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "78": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.732,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.833,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 1.0,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "79": {
+  "round": 2,
+  "temperature": 0.2,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.404,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.706,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.333,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "80": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.778,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.909,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "81": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.2,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.833,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "82": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.396,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.222,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.444,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "83": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.318,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.222,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "84": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.302,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.0,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.364,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "85": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.55,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.286,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.833,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "86": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.771,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.286,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.909,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "87": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.25,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.909,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "88": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.56,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.4,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.786,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "89": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.375,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.8,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.333,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "90": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.426,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.308,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.833,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "91": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.557,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.286,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.444,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "92": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.721,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.429,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.667,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "93": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.583,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.4,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "94": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.4,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.667,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "95": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.592,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.067,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.4,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "96": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.4,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "97": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.446,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.0,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.833,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.3,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "98": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.566,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.562,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.4,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "99": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.594,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.644,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.455,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "100": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.577,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.485,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.444,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "101": {
+  "round": 1,
+  "temperature": 0.4,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.506,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.727,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.167,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "102": {
+  "round": 1,
+  "temperature": 0.4,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.474,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.471,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.444,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "103": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.483,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.684,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.909,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "104": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.506,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.524,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.833,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "105": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.846,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.833,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.75,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "106": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.419,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.733,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 1.0,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "107": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.462,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.25,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.444,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "108": {
+  "round": 1,
+  "temperature": 0.4,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.389,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.136,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.833,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.333,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "109": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.667,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.632,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.909,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "110": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.533,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.522,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.909,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "111": {
+  "round": 2,
+  "temperature": 0.2,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.509,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.667,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.444,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "112": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.519,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.263,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.364,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "113": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.125,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.278,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.9,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "unknown_info",
+    "jaccard": 0.364,
+    "hard_token_mismatch": []
+   }
+  ]
+ }
+}

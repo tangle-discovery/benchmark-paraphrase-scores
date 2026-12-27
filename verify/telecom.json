@@ -1,0 +1,5578 @@
+{
+ "[mms_issue]bad_wifi_calling|break_app_storage_permission|data_mode_off|data_usage_exceeded|user_abroad_roaming_enabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.471,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.569,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|bad_wifi_calling|break_app_storage_permission|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.741,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.874,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_apn_mms_setting|break_app_sms_permission|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.621,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.787,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.765,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_wifi_calling|break_app_storage_permission|data_mode_off|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.548,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.785,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_wifi_calling|break_apn_mms_setting|break_app_both_permissions|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.417,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.411,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.524,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|break_apn_mms_setting|break_app_both_permissions|data_mode_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.621,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.822,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.762,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_wifi_calling|data_mode_off|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.548,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.875,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]break_app_storage_permission|data_mode_off|data_usage_exceeded|user_abroad_roaming_disabled_on[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.548,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.867,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.679,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.482,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|bad_wifi_calling|break_apn_mms_setting|data_mode_off|data_usage_exceeded|user_abroad_roaming_disabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.653,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|bad_wifi_calling|break_app_storage_permission|data_mode_off|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.704,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_app_both_permissions|data_mode_off|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.471,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.462,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|data_mode_off|data_usage_exceeded[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.471,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.504,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|break_app_storage_permission|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.485,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.471,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.667,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]break_apn_mms_setting|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.57,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_wifi_calling|break_apn_mms_setting|data_mode_off|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.515,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.513,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|data_mode_off|user_abroad_roaming_enabled_off[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.741,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.908,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|break_apn_mms_setting|break_app_sms_permission|data_usage_exceeded[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.471,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.594,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|bad_wifi_calling|break_app_both_permissions|data_mode_off|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.581,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.774,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.531,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.711,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|break_apn_mms_setting|break_app_storage_permission|data_mode_off|user_abroad_roaming_disabled_off[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.417,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.417,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]break_apn_mms_setting|break_app_storage_permission|data_mode_off[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.441,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.389,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|break_apn_mms_setting|break_app_both_permissions|data_usage_exceeded[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.581,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.421,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.652,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|break_app_both_permissions|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.531,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.475,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|bad_wifi_calling|data_usage_exceeded|user_abroad_roaming_disabled_on[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.59,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.524,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_wifi_calling|break_apn_mms_setting|break_app_sms_permission|data_mode_off|data_usage_exceeded|user_abroad_roaming_enabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.516,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.596,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.632,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|break_apn_mms_setting|user_abroad_roaming_disabled_on[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.637,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mobile_data_issue]data_mode_off|data_saver_mode_on|user_abroad_roaming_disabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.562,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.427,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mobile_data_issue]data_saver_mode_on|user_abroad_roaming_disabled_on[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.48,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.55,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.632,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_wifi_calling|break_apn_mms_setting|break_app_both_permissions|data_mode_off|user_abroad_roaming_enabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.531,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.777,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|break_apn_mms_setting|unseat_sim_card[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.548,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.433,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.652,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]break_apn_mms_setting|break_app_storage_permission|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.59,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|break_apn_mms_setting|break_app_sms_permission|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.531,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.462,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_wifi_calling|break_apn_mms_setting|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.548,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.598,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|break_apn_mms_setting|data_mode_off|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.679,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.783,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|bad_wifi_calling|break_apn_mms_setting|break_app_sms_permission|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.471,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.452,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|data_usage_exceeded[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.515,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.677,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_wifi_calling|break_apn_mms_setting|break_app_both_permissions|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.655,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.833,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.765,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|user_abroad_roaming_disabled_on[PERSONA:None]": {
+  "round": 1,
+  "temperature": 0.4,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.455,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.424,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|data_mode_off|data_usage_exceeded[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.316,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.398,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.542,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_app_both_permissions|data_mode_off|data_usage_exceeded|user_abroad_roaming_disabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.515,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.435,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.632,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|break_app_both_permissions|data_mode_off|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.417,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.45,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.524,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|break_apn_mms_setting|break_app_both_permissions|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.581,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.694,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|bad_wifi_calling|break_app_both_permissions|data_mode_off|user_abroad_roaming_disabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.515,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.429,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|bad_wifi_calling|break_apn_mms_setting|break_app_storage_permission|data_mode_off|unseat_sim_card[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.485,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.423,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mobile_data_issue]bad_network_preference|data_saver_mode_on[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.463,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.548,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.636,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|break_app_sms_permission|data_usage_exceeded|user_abroad_roaming_enabled_off[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.405,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.442,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|bad_wifi_calling|break_apn_mms_setting|break_app_storage_permission|data_mode_off|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.515,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.462,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]break_app_both_permissions|data_usage_exceeded[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.655,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.707,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]break_app_storage_permission[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.621,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.745,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mobile_data_issue]bad_network_preference|data_saver_mode_on|data_usage_exceeded|user_abroad_roaming_enabled_off[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.81,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.757,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mobile_data_issue]bad_vpn|data_saver_mode_on|data_usage_exceeded[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.51,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.519,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[service_issue]airplane_mode_on|contract_end_suspension|lock_sim_card_pin[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.667,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.496,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mobile_data_issue]bad_network_preference|bad_vpn|data_mode_off|data_saver_mode_on|user_abroad_roaming_disabled_on[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.442,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.458,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_wifi_calling|break_app_sms_permission|data_mode_off|data_usage_exceeded|user_abroad_roaming_disabled_on[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.621,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.68,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|break_app_sms_permission|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.707,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mobile_data_issue]airplane_mode_on|bad_network_preference|bad_vpn|data_mode_off|data_usage_exceeded|user_abroad_roaming_disabled_off[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.357,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.507,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|bad_wifi_calling|break_apn_mms_setting|data_mode_off|data_usage_exceeded|user_abroad_roaming_disabled_on[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.531,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.445,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_app_sms_permission|user_abroad_roaming_enabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.491,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.632,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_wifi_calling|break_apn_mms_setting|break_app_sms_permission|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.515,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.523,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mobile_data_issue]airplane_mode_on|bad_network_preference|bad_vpn|user_abroad_roaming_disabled_on[PERSONA:Easy]": {
+  "round": 1,
+  "temperature": 0.4,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.48,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.405,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|break_apn_mms_setting|data_mode_off|data_usage_exceeded|unseat_sim_card[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.679,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.755,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|break_app_storage_permission|data_mode_off|unseat_sim_card[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.679,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.55,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.762,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_wifi_calling|break_apn_mms_setting|data_mode_off|user_abroad_roaming_enabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.441,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.383,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.35,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_wifi_calling|break_app_storage_permission|data_mode_off|data_usage_exceeded[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.441,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.466,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mobile_data_issue]airplane_mode_on|bad_network_preference|data_mode_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.4,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.475,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_wifi_calling|break_app_storage_permission|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.729,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.55,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_app_sms_permission|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.471,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.463,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_wifi_calling|break_apn_mms_setting|data_mode_off|unseat_sim_card[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.655,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.78,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.652,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_app_storage_permission|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.389,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_wifi_calling|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.679,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.522,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.765,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|break_apn_mms_setting|data_mode_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.643,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.423,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mobile_data_issue]bad_network_preference|bad_vpn|data_mode_off|data_saver_mode_on[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.521,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.448,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_wifi_calling|break_app_both_permissions|user_abroad_roaming_disabled_on[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.548,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.57,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|bad_wifi_calling|break_apn_mms_setting|break_app_both_permissions|data_usage_exceeded[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.515,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.411,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|break_apn_mms_setting|break_app_storage_permission|user_abroad_roaming_enabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.679,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.684,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_app_sms_permission|data_mode_off|data_usage_exceeded|user_abroad_roaming_disabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.531,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.461,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|break_app_sms_permission|data_mode_off|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.504,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|break_app_storage_permission|data_mode_off|data_usage_exceeded[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.655,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.462,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.652,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_wifi_calling|break_apn_mms_setting|break_app_both_permissions|data_usage_exceeded|user_abroad_roaming_disabled_on[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.621,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.466,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_apn_mms_setting|break_app_storage_permission|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.411,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]break_app_sms_permission|data_mode_off|data_usage_exceeded|unseat_sim_card[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.679,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.793,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.8,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|break_app_storage_permission|data_mode_off|unseat_sim_card[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.548,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_wifi_calling|break_app_sms_permission|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.417,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.711,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|bad_wifi_calling|break_app_both_permissions|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.621,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.545,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]break_app_storage_permission|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.471,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.41,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.632,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|bad_wifi_calling|break_app_sms_permission[PERSONA:Easy]": {
+  "round": 1,
+  "temperature": 0.4,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.741,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.444,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.714,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|break_apn_mms_setting|break_app_storage_permission|data_mode_off|user_abroad_roaming_disabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.621,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.644,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mobile_data_issue]airplane_mode_on|bad_vpn|data_mode_off|user_abroad_roaming_disabled_on[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.622,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.779,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.667,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|break_apn_mms_setting|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.471,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.526,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.632,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|break_apn_mms_setting|break_app_both_permissions|data_usage_exceeded|user_abroad_roaming_disabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.714,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.555,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[service_issue]break_apn_settings[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.923,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.663,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|break_app_storage_permission|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.741,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.843,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_apn_mms_setting|data_usage_exceeded|user_abroad_roaming_enabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.741,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.885,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[service_issue]airplane_mode_on|break_apn_settings|contract_end_suspension|lock_sim_card_pin[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.786,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.47,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.692,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_wifi_calling|break_app_storage_permission|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.548,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.466,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|bad_wifi_calling|break_apn_mms_setting|break_app_both_permissions|data_usage_exceeded|user_abroad_roaming_disabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.655,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.793,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|bad_wifi_calling|break_apn_mms_setting|break_app_storage_permission|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.655,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.785,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|break_app_sms_permission|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.644,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|bad_wifi_calling|break_app_sms_permission|unseat_sim_card[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.548,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.785,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.762,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|break_apn_mms_setting|break_app_storage_permission|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:None]": {
+  "round": 1,
+  "temperature": 0.4,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.531,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.425,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|data_mode_off|unseat_sim_card[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.655,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.886,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|break_apn_mms_setting|break_app_storage_permission|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.429,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.711,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]break_apn_mms_setting|data_mode_off|data_usage_exceeded|unseat_sim_card[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.655,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.458,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mobile_data_issue]data_mode_off|data_saver_mode_on|data_usage_exceeded|user_abroad_roaming_disabled_off[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.674,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.479,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|break_apn_mms_setting|break_app_storage_permission|data_mode_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.679,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.504,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.762,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_wifi_calling|break_apn_mms_setting|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.621,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.449,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.765,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_apn_mms_setting|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.405,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.429,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_apn_mms_setting|break_app_sms_permission|data_mode_off|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.581,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.407,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|bad_wifi_calling|break_app_storage_permission|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.471,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.43,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|break_apn_mms_setting|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.457,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.479,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mobile_data_issue]airplane_mode_on|data_mode_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.667,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.475,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|break_apn_mms_setting|break_app_storage_permission|data_mode_off|data_usage_exceeded|user_abroad_roaming_disabled_on[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.531,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.612,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|break_apn_mms_setting|break_app_storage_permission|unseat_sim_card[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.562,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.785,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.762,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_wifi_calling|break_app_both_permissions|data_mode_off|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.641,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.632,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|bad_wifi_calling|break_app_storage_permission|data_mode_off|data_usage_exceeded|user_abroad_roaming_disabled_on[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.569,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|break_app_sms_permission|data_usage_exceeded[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.466,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]break_apn_mms_setting|break_app_storage_permission|data_usage_exceeded|unseat_sim_card[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.417,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.541,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]break_app_both_permissions|data_mode_off|user_abroad_roaming_disabled_on[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.548,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.445,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.55,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_app_storage_permission|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.469,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.483,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.765,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_apn_mms_setting|data_mode_off|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.621,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.729,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_wifi_calling|break_app_sms_permission|data_mode_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.621,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.479,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.652,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_apn_mms_setting|data_mode_off|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.581,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.386,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.632,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|break_apn_mms_setting|data_usage_exceeded|user_abroad_roaming_disabled_on[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.417,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.437,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.632,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_apn_mms_setting|break_app_storage_permission|data_mode_off|data_usage_exceeded[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.548,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.504,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_apn_mms_setting|break_app_sms_permission|data_mode_off|user_abroad_roaming_enabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.567,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.708,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.524,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]break_apn_mms_setting|data_mode_off|data_usage_exceeded|user_abroad_roaming_disabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.679,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.565,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|bad_wifi_calling|break_apn_mms_setting|user_abroad_roaming_enabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.378,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.409,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|break_app_sms_permission|data_mode_off|data_usage_exceeded|unseat_sim_card[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.531,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.586,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|bad_wifi_calling|break_apn_mms_setting|break_app_sms_permission|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.471,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.406,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|bad_wifi_calling|break_apn_mms_setting|break_app_storage_permission|data_mode_off|data_usage_exceeded[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.655,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.585,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.652,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|break_apn_mms_setting|break_app_storage_permission|data_usage_exceeded|user_abroad_roaming_enabled_off[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.5,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.449,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.632,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|break_app_storage_permission|user_abroad_roaming_disabled_on[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.679,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.647,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.524,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mobile_data_issue]bad_vpn|data_saver_mode_on|user_abroad_roaming_enabled_off[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.562,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.57,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|break_app_sms_permission|data_mode_off|user_abroad_roaming_disabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.567,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.437,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]break_apn_mms_setting|break_app_both_permissions|data_mode_off|data_usage_exceeded[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.548,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.41,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]break_app_sms_permission|data_mode_off|data_usage_exceeded|user_abroad_roaming_enabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.429,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.416,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_apn_mms_setting|break_app_storage_permission|data_mode_off|unseat_sim_card[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.441,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.663,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_apn_mms_setting|break_app_sms_permission|data_mode_off|unseat_sim_card[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.485,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.459,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_wifi_calling|break_apn_mms_setting|break_app_storage_permission|data_mode_off|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.551,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|break_apn_mms_setting|break_app_both_permissions|user_abroad_roaming_disabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.531,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.461,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_wifi_calling|data_mode_off|user_abroad_roaming_enabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.567,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.424,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|bad_wifi_calling|break_apn_mms_setting|break_app_storage_permission|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.457,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.458,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]break_app_sms_permission|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.405,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.419,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_wifi_calling|break_apn_mms_setting|break_app_sms_permission|data_mode_off|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.548,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.513,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|break_apn_mms_setting|break_app_both_permissions|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.548,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.763,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_app_both_permissions|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:None]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.471,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.418,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_wifi_calling|break_apn_mms_setting|break_app_storage_permission|data_usage_exceeded|user_abroad_roaming_enabled_off[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.657,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|break_app_both_permissions|data_usage_exceeded[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.417,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.555,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_wifi_calling|break_apn_mms_setting|break_app_both_permissions|user_abroad_roaming_disabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.831,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_wifi_calling|break_apn_mms_setting|break_app_both_permissions|data_mode_off|user_abroad_roaming_disabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.694,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|break_apn_mms_setting|break_app_both_permissions[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.417,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.774,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|bad_wifi_calling|break_apn_mms_setting|break_app_both_permissions|data_mode_off|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.548,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.417,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_wifi_calling|break_app_both_permissions|data_usage_exceeded|user_abroad_roaming_disabled_off[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.741,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.583,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_wifi_calling|break_app_sms_permission|data_usage_exceeded|user_abroad_roaming_disabled_off[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.405,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.589,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.684,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_wifi_calling|break_app_both_permissions|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.417,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.466,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|bad_network_preference|break_app_storage_permission|data_mode_off|user_abroad_roaming_disabled_on[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.515,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.482,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.579,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|break_app_sms_permission|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.471,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.435,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.571,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_wifi_calling|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.621,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.602,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.632,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mobile_data_issue]bad_vpn|data_saver_mode_on|data_usage_exceeded|user_abroad_roaming_disabled_on[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.356,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.586,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]airplane_mode_on|break_app_both_permissions|data_mode_off|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.679,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.479,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mobile_data_issue]airplane_mode_on|bad_vpn|data_saver_mode_on|user_abroad_roaming_enabled_off[PERSONA:Hard]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.404,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.438,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.6,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_network_preference|bad_wifi_calling|break_apn_mms_setting|break_app_storage_permission|data_usage_exceeded[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.485,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.593,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.682,
+    "hard_token_mismatch": []
+   }
+  ]
+ },
+ "[mms_issue]bad_wifi_calling|break_apn_mms_setting|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:Easy]": {
+  "round": 0,
+  "temperature": 0.8,
+  "pass": true,
+  "checks": [
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "reason_for_call",
+    "jaccard": 0.679,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "task_instructions",
+    "jaccard": 0.732,
+    "hard_token_mismatch": []
+   },
+   {
+    "lost": [],
+    "added": [],
+    "changed": [],
+    "equivalent": true,
+    "key": "known_info",
+    "jaccard": 0.722,
+    "hard_token_mismatch": []
+   }
+  ]
+ }
+}
